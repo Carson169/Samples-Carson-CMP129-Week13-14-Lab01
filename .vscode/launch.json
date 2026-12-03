@@ -3,12 +3,24 @@
   "configurations": [
     {
       "type": "java",
-      "name": "Run JavaFX",
+      "name": "LabLauncher",
       "request": "launch",
-      "mainClass": "${file}",
-      "cwd": "${workspaceFolder}",
-      "console": "integratedTerminal",
-      "vmArgs": "--module-path \"C:/Users/AHedhli/Downloads/openjfx-27.0.1_windows-x64_bin-sdk (1)/javafx-sdk-27.0.1/lib\" --add-modules javafx.controls,javafx.media"
+      "mainClass": "LabLauncher",
+      "projectName": "cmp129-week13-14-lab01"
+    },
+    {
+      "type": "java",
+      "name": "ShapesMediaApp",
+      "request": "launch",
+      "mainClass": "ShapesMediaApp",
+      "projectName": "cmp129-week13-14-lab01"
+    },
+    {
+      "type": "java",
+      "name": "Run JavaFX Calculator (SDK, no Maven)",
+      "request": "launch",
+      "mainClass": "MainClass",
+      "vmArgs": "--module-path \"C:\\Users\\samples.carson\\Downloads\\openjfx-27.0.1_windows-x64_bin-sdk\\javafx-sdk-27.0.1\\lib\" --add-modules javafx.controls"
     }
   ]
 }
